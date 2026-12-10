@@ -11,11 +11,20 @@ Kumpulan tool CLI kecil (Python) untuk latihan.
 python mini-tools.py
 ```
 
-Nanti pilih menu:
+Menu:
 1. Buat password
 2. Hash teks (MD5/SHA256)
 3. Base64 encode
 4. Base64 decode
+5. Buat QR code
+
+## Catatan QR code
+
+Fitur QR code butuh library tambahan:
+
+```bash
+pip install qrcode[pil]
+```
 
 ## Cara di VS Code
 

@@ -2,24 +2,23 @@
 
 Kumpulan tool CLI kecil (Python) untuk latihan.
 
-## Cara pakai (paling gampang)
+## Cara paling gampang (1 file)
+
+1. Buka `mini-tools.py`
+2. Jalankan:
 
 ```bash
-cd mini-tools
-python main.py
+python mini-tools.py
 ```
 
-Nanti tinggal pilih nomor:
+Nanti pilih menu:
 1. Buat password
 2. Hash teks (MD5/SHA256)
 3. Base64 encode
 4. Base64 decode
 
-## Cara pakai langsung (opsional)
+## Cara di VS Code
 
-```bash
-python tools/passgen.py 16
-python tools/hash_text.py "hello"
-python tools/base64_tool.py encode "hello"
-python tools/base64_tool.py decode "aGVsbG8="
-```
+- Buka folder/repo ini di VS Code
+- Buka Terminal di VS Code
+- Jalankan: `python mini-tools.py` (kalau di Windows bisa `py mini-tools.py`)

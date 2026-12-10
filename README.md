@@ -2,13 +2,20 @@
 
 Kumpulan tool CLI kecil (Python) untuk latihan.
 
-## Tools
+## Cara pakai (paling gampang)
 
-- `tools/passgen.py` — buat password acak
-- `tools/hash_text.py` — hitung hash (sha256/md5) dari teks
-- `tools/base64_tool.py` — encode/decode base64
+```bash
+cd mini-tools
+python main.py
+```
 
-## Pakai
+Nanti tinggal pilih nomor:
+1. Buat password
+2. Hash teks (MD5/SHA256)
+3. Base64 encode
+4. Base64 decode
+
+## Cara pakai langsung (opsional)
 
 ```bash
 python tools/passgen.py 16

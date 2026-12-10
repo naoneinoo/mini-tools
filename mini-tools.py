@@ -15,25 +15,12 @@ def show_hashes(text):
     print("sha256:", hashlib.sha256(data).hexdigest())
 
 
-def make_qr(text, filename="qr.png"):
-    try:
-        import qrcode
-    except ImportError:
-        print("Library qrcode belum ada.")
-        print("Install dulu: pip install qrcode[pil]")
-        return
-    img = qrcode.make(text)
-    img.save(filename)
-    print("QR code disimpan ke:", filename)
-
-
 def menu():
     print("=== mini-tools ===")
     print("1. Buat password")
     print("2. Hash teks (MD5/SHA256)")
     print("3. Base64 encode")
     print("4. Base64 decode")
-    print("5. Buat QR code")
     print("0. Keluar")
 
 
@@ -58,10 +45,6 @@ def main():
                 print(base64.b64decode(text.encode()).decode())
             except Exception:
                 print("Input base64 tidak valid.")
-        elif pilih == "5":
-            text = input("Teks/link untuk QR: ")
-            name = input("Nama file (default qr.png): ").strip() or "qr.png"
-            make_qr(text, name)
         elif pilih == "0":
             break
         else:
